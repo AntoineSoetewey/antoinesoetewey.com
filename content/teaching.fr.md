@@ -23,13 +23,13 @@ layout: "simple"
 - 2022 - 2024 : Analyse des données de survie et de durée (LSTAT2220)
 - 2021 - 2024 : Biostatistiques et analyse critique de l'information (LVETE1262)
 - 2017 - 2024 : Traitement statistique des données (WFARM1247)
+- 2019 - 2023 : Modèles linéaires généralisés et données discrètes (LSTAT2100)
+- 2017 - 2023 : Statistiques (LESPO2102)
 - 2021 - 2022 : Econométrie (LINGE1221)
 - 2020 - 2021 : Statistiques et science des données (LEPL1109)
-- 2019 - 2023 : Modèles linéaires généralisés et données discrètes (LSTAT2100)
-- 2018 - 2019 : Analyse des données (LSTAT2110)
-- 2017 - 2023 : Statistiques (LESPO2102)
 - 2017 - 2021 : Analyse statistique multivariée (LINGE1222)
 - 2017 - 2020 : Probabilité et statistiques (LFSAB1105)
+- 2018 - 2019 : Analyse des données (LSTAT2110)
 - 2017 - 2018 : Statistique approfondie (LINGE1214)
 
 ## Autres
